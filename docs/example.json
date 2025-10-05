@@ -1,0 +1,120 @@
+{
+  "holding": {
+    "id": "HOLD-001",
+    "name": "ТехноХолдинг",
+    "indicators": {
+      "revenue": 1000000,
+      "profit": 150000,
+      "employees_count": 500,
+      "report_date": "2024-01-15"
+    },
+    "business_lines": [
+      {
+        "name": "IT решения",
+        "indicators": {
+          "revenue": 800000,
+          "profit": 120000,
+          "employees_count": 300,
+          "report_date": "2024-01-15"
+        },
+        "companies": [
+          {
+            "tax_id": "1234567890",
+            "name": "ТехноСофт",
+            "indicators": {
+              "revenue": 500000,
+              "profit": 80000,
+              "employees_count": 150,
+              "report_date": "2024-01-15"
+            },
+            "departments": [
+              {
+                "name": "Разработка",
+                "building": {
+                  "name": "Главный офис",
+                  "address": {
+                    "city": "Москва",
+                    "street": "Тверская",
+                    "building": "25"
+                  },
+                  "area": 2000
+                },
+                "employees": [
+                  {
+                    "id": "EMP-001",
+                    "name": "Иван Иванов",
+                    "position": "Senior Developer",
+                    "performance": {
+                      "revenue": 0,
+                      "profit": 0,
+                      "employees_count": 1,
+                      "report_date": "2024-01-15"
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "Продажи",
+                "building": {
+                  "name": "Главный офис",
+                  "address": {
+                    "city": "Москва",
+                    "street": "Тверская",
+                    "building": "25"
+                  },
+                  "area": 2000
+                },
+                "employees": [
+                  {
+                    "id": "EMP-002",
+                    "name": "Петр Петров",
+                    "position": "Sales Manager",
+                    "performance": {
+                      "revenue": 0,
+                      "profit": 50000,
+                      "employees_count": 1,
+                      "report_date": "2024-01-15"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tax_id": "0987654321",
+            "name": "ТехноОблако",
+            "indicators": {
+              "revenue": 300000,
+              "profit": 40000,
+              "employees_count": 150,
+              "report_date": "2024-01-15"
+            },
+            "departments": []
+          }
+        ]
+      },
+      {
+        "name": "Розничная торговля",
+        "indicators": {
+          "revenue": 200000,
+          "profit": 30000,
+          "employees_count": 200,
+          "report_date": "2024-01-15"
+        },
+        "companies": [
+          {
+            "tax_id": "5555555555",
+            "name": "ТехноМаркет",
+            "indicators": {
+              "revenue": 200000,
+              "profit": 30000,
+              "employees_count": 200,
+              "report_date": "2024-01-15"
+            },
+            "departments": []
+          }
+        ]
+      }
+    ]
+  }
+}
